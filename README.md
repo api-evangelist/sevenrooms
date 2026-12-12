@@ -84,26 +84,26 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Sevenrooms Domain Security](https://apis.io/security/sevenrooms/sevenrooms-domain-security/)
-- [Sevenrooms Trust Center](https://apis.io/security/sevenrooms/sevenrooms-trust-center/)
+- [SevenRooms Domain Security](https://apis.io/security/sevenrooms/sevenrooms-domain-security/)
+- [SevenRooms Trust Center](https://apis.io/security/sevenrooms/sevenrooms-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Sevenrooms Plans Pricing](https://apis.io/plans/sevenrooms/sevenrooms-plans-pricing/)
+- [SevenRooms Plans Pricing](https://apis.io/plans/sevenrooms/sevenrooms-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Sevenrooms Rate Limits](https://apis.io/rate-limits/sevenrooms/sevenrooms-rate-limits/)
+- [SevenRooms Rate Limits](https://apis.io/rate-limits/sevenrooms/sevenrooms-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Sevenrooms Finops](https://apis.io/finops/sevenrooms/sevenrooms-finops/)
+- [SevenRooms Finops](https://apis.io/finops/sevenrooms/sevenrooms-finops/)
 
 ## Where to find this API
 
@@ -119,19 +119,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Terms of service](https://sevenrooms.com/terms-of-service/)
 - [Privacy policy](https://sevenrooms.com/privacy-policy/)
 - [GitHub](https://github.com/sevenrooms)
+- [Status](https://status.sevenrooms.com/)
 
 ## API Evangelist rating
 
-**Kin Score 27.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
+| Discoverability | 64.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 59.2 |
+| Access clarity | 63.8 |
 
 **Agent readiness 3.1** — human-only
 
@@ -156,8 +157,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sevenrooms/](https://apis.io/providers/sevenrooms/).
 
